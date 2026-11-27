@@ -1,0 +1,33 @@
+--- 1. Tiga jenis antrean lewat perangkat utama dari config.properties ---
+[LAYAR] ===== NOMOR P-014 =====
+[LAYAR] Silakan menuju: Loket Prioritas 1
+[LAYAR] Mohon didahulukan ke Loket Prioritas 1 untuk layanan Pengambilan KTM (Prioritas: Lansia).
+[LAYAR] ===== NOMOR JT-003 =====
+[LAYAR] Silakan menuju: Ruang B203
+[LAYAR] Janji temu dengan Dr. Nadia pukul 10:30, perihal Konsultasi KRS.
+[LAYAR] ===== NOMOR R-102 =====
+[LAYAR] Silakan menuju: Loket 2
+[LAYAR] Silakan menuju Loket 2 untuk layanan Legalisir Ijazah.
+
+--- 2. Skenario gangguan: layar panggil padam -> fallback otomatis ---
+!! Layar Panggil tidak aktif -> beralih ke perangkat cadangan
+[APP] Antrean P-015 | Loket Prioritas 1 | Mohon didahulukan ke Loket Prioritas 1 untuk layanan Legalisir KK (Prioritas: Ibu hamil).
+Perangkat yang akhirnya dipakai: Notifikasi Aplikasi (objek antrean yang sama, tidak dibuat baru)
+
+--- 3. Semua perangkat gagal -> exception terkendali ---
+!! Layar Panggil tidak aktif -> beralih ke perangkat cadangan
+!! Notifikasi Aplikasi tidak aktif -> beralih ke perangkat cadangan
+Ditangani: Semua perangkat panggil (utama dan cadangan) gagal
+
+--- 4. Satu objek antrean, keempat perangkat bergantian lewat setPerangkat() ---
+[LAYAR] ===== NOMOR R-104 =====
+[LAYAR] Silakan menuju: Loket 2
+[LAYAR] Silakan menuju Loket 2 untuk layanan Legalisir Ijazah dan Transkrip Nilai untuk keperluan melamar beasiswa luar negeri.
+[TTS] Nomor antrean R-104, silakan menuju Loket 2. Silakan menuju Loket 2 untuk layanan Legalisir Ijazah dan Transkrip Nilai untuk keperluan melamar beasiswa luar negeri.
+[PRINTER] +------------------------------+
+[PRINTER] |  TIKET ANTREAN KAMPUS UNAMIN |
+[PRINTER] |  No. R-104
+[PRINTER] |  Tujuan: Loket 2
+[PRINTER] |  Silakan menuju Loket 2 untuk layanan Legalisir Ijazah dan Transkrip Nilai untuk keperluan melamar beasiswa luar negeri.
+[PRINTER] +------------------------------+
+[APP] Antrean R-104 | Loket 2 | Silakan menuju Loket 2 untuk layanan Legalisir Ijazah dan Transkrip Nilai untuk keperluan melamar b…

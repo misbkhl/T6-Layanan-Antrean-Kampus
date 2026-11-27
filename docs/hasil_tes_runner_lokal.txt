@@ -1,0 +1,30 @@
+PASS  ConcreteImplementorTest :: Notifikasi: isi yang lebih dari 100 karakter dipotong tepat 100 karakter berakhiran …
+PASS  ConcreteImplementorTest :: Notifikasi: teks pendek / tepat pada batas tidak diubah
+PASS  ConcreteImplementorTest :: Notifikasi: judul dibatasi 50 karakter dan baris keluaran tidak melebihi batas gabungan
+PASS  ConcreteImplementorTest :: Layar padam: aktif()==false dan panggil() melempar PerangkatGagalException
+PASS  ConcreteImplementorTest :: Layar: dapat dinyalakan kembali setelah padam
+PASS  ConcreteImplementorTest :: Printer: mencetak tiket berisi nomor & tujuan dan menambah penghitung cetak
+PASS  ConcreteImplementorTest :: Suara: keluaran berawalan [TTS] dan memuat nomor serta lokasi
+PASS  ConcreteImplementorTest :: Semua Concrete Implementor yang tidak aktif melempar PerangkatGagalException
+PASS  ConcreteImplementorTest :: Integrasi Bridge: AntreanPrioritas -> NotifikasiAplikasi lewat setPerangkat() saat runtime
+PASS  PemrosesAntreanTest :: Perangkat utama aktif -> dipakai langsung, cadangan tidak tersentuh
+PASS  PemrosesAntreanTest :: Fallback: layar padam (aktif()==false) -> beralih ke notifikasi, objek antrean sama
+PASS  PemrosesAntreanTest :: Fallback: perangkat aktif tetapi melempar PerangkatGagalException
+PASS  PemrosesAntreanTest :: Fallback berantai: melompati cadangan yang juga mati hingga menemukan yang hidup
+PASS  PemrosesAntreanTest :: Semua perangkat gagal -> PerangkatGagalException
+PASS  PemrosesAntreanTest :: Semua gagal -> jembatan antrean dipulihkan ke perangkat semula
+PASS  PemrosesAntreanTest :: Perangkat yang sama di utama & cadangan tidak dicoba dua kali
+PASS  PemrosesAntreanTest :: prosesSemua mengurutkan: Prioritas (10) -> Janji Temu (50) -> Reguler (100)
+PASS  PemrosesAntreanTest :: prosesSemua: bobot sama diurutkan menurut nomor urut (FIFO)
+PASS  PemrosesAntreanTest :: Bridge: pesan disusun Abstraction, diterima Implementor apa adanya
+PASS  SaluranFactoryTest :: buat(kode) menghasilkan Concrete Implementor yang tepat untuk keempat kode
+PASS  SaluranFactoryTest :: Nama kelas yang bukan PerangkatPanggilAntrean ditolak dengan IllegalArgumentException
+PASS  SaluranFactoryTest :: Perangkat utama dan cadangan dibaca sesuai config (urutan terjaga, spasi diabaikan)
+PASS  SaluranFactoryTest :: Kunci [kode].aktif=false pada config membuat perangkat tidak aktif
+PASS  SaluranFactoryTest :: Kode tidak dikenal -> IllegalArgumentException; kode kosong/null juga ditolak
+PASS  SaluranFactoryTest :: Perluasan OCP: kelas Implementor baru dimuat lewat nama kelas di config, tanpa mengubah Factory
+PASS  SaluranFactoryTest :: perangkat.utama belum diisi -> IllegalStateException; cadangan kosong -> daftar kosong
+PASS  SaluranFactoryTest :: dariBerkas membaca config.properties dari disk
+PASS  SaluranFactoryTest :: dariBerkas pada berkas yang tidak ada -> IOException
+
+Total=28 lulus=28 gagal=0
