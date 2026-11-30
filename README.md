@@ -82,11 +82,17 @@ cd python && python3 -m unittest -v && python3 antrean_bridge.py
 
 Pembagian Peran Anggota
 Anggota Peran Kontribusi Utama
-Anggota 1 (Mokhammad Misbakhul Munir) Analisis, Dokumentator, & Perluasan Fitur Bab 1 (Latar Belakang & Analisis Masalah), Bab 2 (Perhitungan M×N vs M+N), Bab 3 (Justifikasi Bridge Pattern), PapanLedKampus.java (Tahap 3 — OCP), Laporan PDF utuh (Bab 1–7), README.md, video demo
+Anggota 1 (Mokhammad Misbakhul Munir) Analisis, Dokumentator, & Perluasan Fitur Bab 1 (Latar Belakang & Analisis Masalah), Bab 2 (Perhitungan M×N vs M+N), Bab 3 (Justifikasi Bridge Pattern), PapanLedKampus.java AntranLegalisir.java (Tahap 3 — OCP), Laporan PDF utuh (Bab 1–7), README.md, video demo
 Anggota 2 Arsitek & Abstraksi AntreanKampus, 3 Refined Abstraction, Python, UML
 Anggota 3 Implementor, Factory & QA 4 Concrete Implementor, SaluranFactory, PemrosesAntrean, JUnit 5
+
 Kelompok Perluasan OCP PapanLedKampus (Tahap 3)
 Riwayat Commit Penting
 Commit Keterangan
 Initial commit Seluruh implementasi awal Bridge Pattern
 Tahap 3: tambah PapanLedKampus Perluasan OCP — hanya 1 file baru, 0 file lama diubah
+
+## Video Demo
+
+Tautan video demo presentasi kelompok:
+(https://drive.google.com/file/d/1fWN2Jj3hUICdl0k-n2PTgEnClIEFBnC0/view?usp=sharing)
